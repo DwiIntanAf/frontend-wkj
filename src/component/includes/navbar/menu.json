@@ -1,0 +1,61 @@
+{
+  "menuItems": ["Beranda", "Identifikasi Tanaman", "Education","Fasilitas", "Layanan", "Artikel", "Berita", "Tentang"],
+  "services": [
+    {
+      "id": 1,
+      "title": "Pelayanan Rawat Jalan Berbasis Jamu",
+      "description": "Layanan pengobatan dengan pendekatan jamu tradisional",
+      "icon": "🏥",
+      "href": "Pelayanan Rawat Jalan Berbasis Jamu"
+    },
+    {
+      "id": 2,
+      "title": "Griya Jamu",
+      "description": "Pusat pembelajaran dan pengembangan jamu",
+      "icon": "🌿",
+      "href": "Griya Jamu"
+    },
+    {
+      "id": 3,
+      "title": "Laboratorium Klinik",
+      "description": "Fasilitas pengujian dan penelitian klinis",
+      "icon": "🔬",
+      "href": "Laboratorium Klinik"
+    },
+    {
+      "id": 4,
+      "title": "Akupuntur & Akupresure",
+      "description": "Terapi pengobatan tradisional",
+      "icon": "💆",
+      "href": "Akupuntur & Akupresure"
+    },
+    {
+      "id": 5,
+      "title": "Konsultasi Gizi",
+      "description": "Layanan konsultasi nutrisi dan diet",
+      "icon": "🥗",
+      "href": "Konsultasi Gizi"
+    },
+    {
+      "id": 6,
+      "title": "Wisata Edukasi Tanaman Obat",
+      "description": "Program wisata edukasi berbasis tanaman obat",
+      "icon": "🌺",
+      "href": "Wisata Edukasi Tanaman Obat"
+    },
+    {
+      "id": 7,
+      "title": "Pelatihan & Workshop Pemanfaatan Tanaman Obat",
+      "description": "Program pelatihan pengolahan tanaman obat",
+      "icon": "👨‍🏫",
+      "href": "Pelatihan & Workshop Pemanfaatan Tanaman Obat"
+    },
+    {
+      "id": 8,
+      "title": "Produk & Layanan Bahan Baku Tanaman Obat",
+      "description": "Penyediaan bahan baku tanaman obat berkualitas",
+      "icon": "🌾",
+      "href": "produk-layanan"
+    }
+  ]
+}
